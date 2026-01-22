@@ -1,0 +1,53 @@
+<div class="background-style">
+    <div class="bg-img">
+        <img src="images/bg-image/login-bg.png" alt="Background">
+    </div>
+    <div class="flex-center main-template">
+        <div class="login-container d-flex">
+            <div class="login-img">
+                <img src="images/login-page/login-template.png" alt="login-template">
+            </div>
+            <div class=""> </div>
+            <div class="login-page-details">
+                <div class="login-details-margin">
+                    <div class="login-heading flex-between">
+                        <div class="heading-login">
+                            <h1>Login</h1>
+                        </div>
+                        <div class="heading-signup">
+                            <h1>Signup</h1>
+                        </div>
+                    </div>
+                    <div class="login-details-gap">
+                        <div class="login-form">
+                            <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" autocomplete="off">
+                                <div class="flex-column">
+                                    <label for="email"><span>Email</span></label>
+                                    <input type="email" id="email" name="user_email" formControlName="email" required
+                                        aria-required="true" autocomplete="off" />
+                                </div>
+                                <div class="flex-column">
+                                    <label for="password"><span>Password</span></label>
+                                    <input type="password" id="password" name="new_password" formControlName="password"
+                                        required aria-required="true" autocomplete="off" />
+                                </div>
+                                <div class="forgot-psw">
+                                    <a>Forgot Password</a>
+                                </div>
+                                <div class="login-btn-container">
+                                    <button type="submit" class="btn-size login-btn"> Login </button>
+                                </div>
+
+                            </form>
+                        </div>
+                        <div class="text-divider"><span>or Signup using</span></div>
+                        <div class="signup-btn-container">
+                            <button type="submit" class="btn-size btn-signup"> Signup </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

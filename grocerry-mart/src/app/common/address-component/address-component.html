@@ -1,0 +1,77 @@
+<div class="">
+    <div class="add-container flex-column gap-item">
+        <div class="flex-between address-header">
+            <span><strong>Select Delivery Address</strong></span>
+            <div class="new-add-btn">
+                <a role="button" tabindex="0">ADD NEW ADDRESS</a>
+            </div>
+        </div>
+
+
+        <div class="address-main-containe flex-column gap-item">
+            <div class="default-add-container">
+                <h5>DEFAULT ADDRESS</h5>
+                @for(address of addressList(); track address.addId){
+                @if(address.default){
+                <div class="default-add flex-start">
+                    <input id="default-address" type="radio" name="selectAddress" [value]="address.addId" (change)="selectedAddressId=address.addId">
+                    <div>
+                        <label for="default-address">
+                            <span class="flex-column flex-gap-add">
+                                <span>
+                                    <span><strong>{{address.name}}</strong></span>
+                                    <span class="address-type-badge">{{address.addType}}</span>
+                                </span>
+                                <span class="flex-column add-bedge">
+                                    <span>{{address.address1}}, {{address.address2}}</span>
+                                    <span>Landmark: {{address.landmark}}</span>
+                                    <span>{{address.city}}, {{address.state}} -
+                                        {{address.pincode}}</span>
+                                </span>
+                                <span>
+                                    <span class="add-bedge">Mobile:
+                                        <strong>{{address.mobileNumber}}</strong></span>
+                                </span>
+                            </span>
+                        </label>
+                    </div>
+                </div>
+                }
+                }
+            </div>
+            <div>
+                <h5>OTHER ADDRESS</h5>
+                @for(address of addressList(); track address.addId){
+                @if(!address.default){
+                <div class="other-address flex-start">
+                    <input type="radio" id="address-{{address.addId}}" name="selectAddress" [value]="address.addId" (change)="selectedAddressId = address.addId">
+                    <label for="address-{{address.addId}}">
+                        <span class="flex-column flex-gap-add">
+                            <span>
+                                <span><strong>{{address.name}}</strong></span>
+                                <span class="address-type-badge">{{address.addType}}</span>
+                            </span>
+                            <span class="flex-column add-bedge">
+                                <span>{{address.address1}}, {{address.address2}}</span>
+                                <span>Landmark: {{address.landmark}}</span>
+                                <span>{{address.city}}, {{address.state}} -
+                                    {{address.pincode}}</span>
+                            </span>
+                            <span>
+                                <span class="add-bedge">Mobile:
+                                    <strong>{{address.mobileNumber}}</strong></span>
+                            </span>
+                        </span>
+
+                    </label>
+                </div>
+                }}
+            </div>
+        </div>
+
+        <div class="add-new-address">
+            <a role="button" tabindex="0">+ Add New Address</a>
+        </div>
+
+    </div>
+</div>

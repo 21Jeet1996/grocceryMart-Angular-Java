@@ -1,0 +1,4346 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "fruits",
+      "products": [
+        {
+          "id": 1,
+          "name": "Apple",
+          "price": 120,
+          "originalPrice": 150,
+          "unit": "1 kg",
+          "brand": "Fresh Farm",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 65
+            },
+            {
+              "size": "1 kg",
+              "price": 120
+            },
+            {
+              "size": "2 kg",
+              "price": 230
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 150,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 2,
+          "name": "Banana",
+          "price": 40,
+          "originalPrice": 50,
+          "unit": "1 dozen",
+          "brand": "Local Farm",
+          "variants": [
+            {
+              "size": "6 pcs",
+              "price": 25
+            },
+            {
+              "size": "1 dozen",
+              "price": 40
+            },
+            {
+              "size": "2 dozen",
+              "price": 75
+            }
+          ],
+          "img": "assets/images/fruits/banana.png",
+          "searchCount": 200,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 3,
+          "name": "Orange",
+          "price": 80,
+          "originalPrice": 100,
+          "unit": "1 kg",
+          "brand": "Nagpur Special",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 45
+            },
+            {
+              "size": "1 kg",
+              "price": 80
+            },
+            {
+              "size": "2 kg",
+              "price": 150
+            }
+          ],
+          "img": "assets/images/fruits/orange.webp",
+          "searchCount": 140,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 4,
+          "name": "Mango - Alphonso",
+          "price": 350,
+          "originalPrice": 450,
+          "unit": "1 kg",
+          "brand": "Ratnagiri Premium",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 180
+            },
+            {
+              "size": "1 kg",
+              "price": 350
+            },
+            {
+              "size": "2 kg",
+              "price": 680
+            }
+          ],
+          "img": "assets/images/fruits/Mango-Alphonso.jpg",
+          "searchCount": 220,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 5,
+          "name": "Mango - Kesar",
+          "price": 220,
+          "originalPrice": 280,
+          "unit": "1 kg",
+          "brand": "Gujarat Fresh",
+          "quality": "Standard",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 120
+            },
+            {
+              "size": "1 kg",
+              "price": 220
+            },
+            {
+              "size": "2 kg",
+              "price": 420
+            }
+          ],
+          "img": "assets/images/fruits/Mango-Kesar.jpg",
+          "searchCount": 180,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 6,
+          "name": "Grapes - Green",
+          "price": 90,
+          "originalPrice": 110,
+          "unit": "500g",
+          "brand": "Nashik Vineyards",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 50
+            },
+            {
+              "size": "500g",
+              "price": 90
+            },
+            {
+              "size": "1 kg",
+              "price": 170
+            }
+          ],
+          "img": "assets/images/fruits/Graps-green.png",
+          "searchCount": 130,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 7,
+          "name": "Grapes - Black",
+          "price": 110,
+          "originalPrice": 140,
+          "unit": "500g",
+          "brand": "Nashik Premium",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 60
+            },
+            {
+              "size": "500g",
+              "price": 110
+            },
+            {
+              "size": "1 kg",
+              "price": 200
+            }
+          ],
+          "img": "assets/images/fruits/Grapes-black.png",
+          "searchCount": 120,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 8,
+          "name": "Pomegranate",
+          "price": 160,
+          "originalPrice": 200,
+          "unit": "1 kg",
+          "brand": "Fresh Farm",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 85
+            },
+            {
+              "size": "1 kg",
+              "price": 160
+            },
+            {
+              "size": "2 kg",
+              "price": 300
+            }
+          ],
+          "img": "assets/images/fruits/Pomegranate.webp",
+          "searchCount": 120,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 9,
+          "name": "Papaya",
+          "price": 70,
+          "originalPrice": 90,
+          "unit": "1 pc",
+          "brand": "Tropical Fresh",
+          "variants": [
+            {
+              "size": "Small",
+              "price": 45
+            },
+            {
+              "size": "Medium",
+              "price": 70
+            },
+            {
+              "size": "Large",
+              "price": 95
+            }
+          ],
+          "img": "assets/images/fruits/Papaya.webp",
+          "searchCount": 100,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 10,
+          "name": "Watermelon",
+          "price": 60,
+          "originalPrice": 80,
+          "unit": "1 pc",
+          "brand": "Summer Fresh",
+          "variants": [
+            {
+              "size": "Small (2kg)",
+              "price": 40
+            },
+            {
+              "size": "Medium (4kg)",
+              "price": 60
+            },
+            {
+              "size": "Large (6kg)",
+              "price": 90
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 115,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 11,
+          "name": "Strawberry",
+          "price": 180,
+          "originalPrice": 220,
+          "unit": "200g",
+          "brand": "Berry Fresh",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 95
+            },
+            {
+              "size": "200g",
+              "price": 180
+            },
+            {
+              "size": "400g",
+              "price": 340
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 160,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 12,
+          "name": "Kiwi",
+          "price": 140,
+          "originalPrice": 180,
+          "unit": "3 pcs",
+          "brand": "Imported",
+          "variants": [
+            {
+              "size": "3 pcs",
+              "price": 140
+            },
+            {
+              "size": "6 pcs",
+              "price": 260
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1585059895524-72359e06133a?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 95,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 13,
+          "name": "Pineapple",
+          "price": 65,
+          "originalPrice": 85,
+          "unit": "1 pc",
+          "brand": "Tropical Fresh",
+          "variants": [
+            {
+              "size": "Small",
+              "price": 45
+            },
+            {
+              "size": "Medium",
+              "price": 65
+            },
+            {
+              "size": "Large",
+              "price": 90
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 88,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 14,
+          "name": "Coconut - Fresh",
+          "price": 45,
+          "originalPrice": 55,
+          "unit": "1 pc",
+          "brand": "Kerala Fresh",
+          "variants": [
+            {
+              "size": "1 pc",
+              "price": 45
+            },
+            {
+              "size": "2 pcs",
+              "price": 85
+            }
+          ],
+          "img": "assets/images/fruits/Coconut.jpg",
+          "searchCount": 75,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 15,
+          "name": "Cherry",
+          "price": 200,
+          "originalPrice": 250,
+          "unit": "500g",
+          "brand": "Premium Fruits",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 110
+            },
+            {
+              "size": "500g",
+              "price": 200
+            },
+            {
+              "size": "1 kg",
+              "price": 380
+            }
+          ],
+          "img": "assets/images/fruits/Cherry.webp",
+          "searchCount": 95,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 16,
+          "name": "Blueberry",
+          "price": 250,
+          "originalPrice": 300,
+          "unit": "200g",
+          "brand": "Berry Fresh",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 130
+            },
+            {
+              "size": "200g",
+              "price": 250
+            },
+            {
+              "size": "400g",
+              "price": 480
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1498557850523-fd3d118b962e?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 110,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 17,
+          "name": "Raspberry",
+          "price": 280,
+          "originalPrice": 340,
+          "unit": "200g",
+          "brand": "Berry Fresh",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 150
+            },
+            {
+              "size": "200g",
+              "price": 280
+            }
+          ],
+          "img": "assets/images/fruits/Raspberry.webp",
+          "searchCount": 85,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 18,
+          "name": "Guava",
+          "price": 50,
+          "originalPrice": 65,
+          "unit": "1 kg",
+          "brand": "Tropical Fresh",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 28
+            },
+            {
+              "size": "1 kg",
+              "price": 50
+            },
+            {
+              "size": "2 kg",
+              "price": 95
+            }
+          ],
+          "img": "assets/images/fruits/Guava.png",
+          "searchCount": 105,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 19,
+          "name": "Litchi",
+          "price": 120,
+          "originalPrice": 150,
+          "unit": "500g",
+          "brand": "Fresh Farm",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 65
+            },
+            {
+              "size": "500g",
+              "price": 120
+            },
+            {
+              "size": "1 kg",
+              "price": 230
+            }
+          ],
+          "img": "assets/images/fruits/Litchi.webp",
+          "searchCount": 88,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "vegetables",
+      "products": [
+        {
+          "id": 20,
+          "name": "Potato",
+          "price": 40,
+          "originalPrice": 50,
+          "unit": "1 kg",
+          "brand": "Farm Fresh",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 22
+            },
+            {
+              "size": "1 kg",
+              "price": 40
+            },
+            {
+              "size": "2 kg",
+              "price": 75
+            },
+            {
+              "size": "5 kg",
+              "price": 180
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 180,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 21,
+          "name": "Tomato - Local",
+          "price": 35,
+          "originalPrice": 45,
+          "unit": "500g",
+          "brand": "Local Farm",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 20
+            },
+            {
+              "size": "500g",
+              "price": 35
+            },
+            {
+              "size": "1 kg",
+              "price": 65
+            }
+          ],
+          "img": "assets/images/vegetables/tomato-local.webp",
+          "searchCount": 190,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 22,
+          "name": "Tomato - Hybrid",
+          "price": 50,
+          "originalPrice": 60,
+          "unit": "500g",
+          "brand": "Premium Farm",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 28
+            },
+            {
+              "size": "500g",
+              "price": 50
+            },
+            {
+              "size": "1 kg",
+              "price": 95
+            }
+          ],
+          "img": "assets/images/vegetables/Tomato-Hybrid.webp",
+          "searchCount": 150,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 23,
+          "name": "Onion",
+          "price": 45,
+          "originalPrice": 55,
+          "unit": "1 kg",
+          "brand": "Nashik Special",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 25
+            },
+            {
+              "size": "1 kg",
+              "price": 45
+            },
+            {
+              "size": "2 kg",
+              "price": 85
+            },
+            {
+              "size": "5 kg",
+              "price": 200
+            }
+          ],
+          "img": "assets/images/vegetables/Onion.webp",
+          "searchCount": 210,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 24,
+          "name": "Carrot - Orange",
+          "price": 55,
+          "originalPrice": 70,
+          "unit": "500g",
+          "brand": "Ooty Fresh",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 30
+            },
+            {
+              "size": "500g",
+              "price": 55
+            },
+            {
+              "size": "1 kg",
+              "price": 100
+            }
+          ],
+          "img": "assets/images/vegetables/Carrot-Orange.webp",
+          "searchCount": 160,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 25,
+          "name": "Carrot - Red",
+          "price": 45,
+          "originalPrice": 55,
+          "unit": "500g",
+          "brand": "Local Farm",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 25
+            },
+            {
+              "size": "500g",
+              "price": 45
+            },
+            {
+              "size": "1 kg",
+              "price": 85
+            }
+          ],
+          "img": "assets/images/vegetables/Carrot-red.webp",
+          "searchCount": 120,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 26,
+          "name": "Cucumber",
+          "price": 40,
+          "originalPrice": 50,
+          "unit": "500g",
+          "brand": "Fresh Greens",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 22
+            },
+            {
+              "size": "500g",
+              "price": 40
+            },
+            {
+              "size": "1 kg",
+              "price": 75
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1449300079323-02e209d9d3a6?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 130,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 27,
+          "name": "Spinach",
+          "price": 25,
+          "originalPrice": 35,
+          "unit": "250g",
+          "brand": "Organic Greens",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 12
+            },
+            {
+              "size": "250g",
+              "price": 25
+            },
+            {
+              "size": "500g",
+              "price": 45
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 100,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 28,
+          "name": "Cauliflower",
+          "price": 55,
+          "originalPrice": 70,
+          "unit": "1 pc",
+          "brand": "Farm Fresh",
+          "variants": [
+            {
+              "size": "Small",
+              "price": 35
+            },
+            {
+              "size": "Medium",
+              "price": 55
+            },
+            {
+              "size": "Large",
+              "price": 75
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 95,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 29,
+          "name": "Cabbage",
+          "price": 35,
+          "originalPrice": 45,
+          "unit": "1 pc",
+          "brand": "Green Valley",
+          "variants": [
+            {
+              "size": "Small",
+              "price": 25
+            },
+            {
+              "size": "Medium",
+              "price": 35
+            },
+            {
+              "size": "Large",
+              "price": 50
+            }
+          ],
+          "img": "assets/images/vegetables/Cabbage.webp",
+          "searchCount": 85,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 30,
+          "name": "Broccoli",
+          "price": 85,
+          "originalPrice": 110,
+          "unit": "300g",
+          "brand": "Imported Premium",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "150g",
+              "price": 45
+            },
+            {
+              "size": "300g",
+              "price": 85
+            },
+            {
+              "size": "500g",
+              "price": 130
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 90,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 31,
+          "name": "Green Peas",
+          "price": 80,
+          "originalPrice": 100,
+          "unit": "500g",
+          "brand": "Fresh Farm",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 45
+            },
+            {
+              "size": "500g",
+              "price": 80
+            },
+            {
+              "size": "1 kg",
+              "price": 150
+            }
+          ],
+          "img": "assets/images/vegetables/Green-Peas.webp",
+          "searchCount": 88,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 32,
+          "name": "Eggplant/Brinjal",
+          "price": 40,
+          "originalPrice": 50,
+          "unit": "500g",
+          "brand": "Local Farm",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 22
+            },
+            {
+              "size": "500g",
+              "price": 40
+            },
+            {
+              "size": "1 kg",
+              "price": 75
+            }
+          ],
+          "img": "assets/images/vegetables/Brinjal.webp",
+          "searchCount": 80,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 33,
+          "name": "Capsicum - Green",
+          "price": 60,
+          "originalPrice": 75,
+          "unit": "500g",
+          "brand": "Fresh Greens",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 32
+            },
+            {
+              "size": "500g",
+              "price": 60
+            },
+            {
+              "size": "1 kg",
+              "price": 110
+            }
+          ],
+          "img": "assets/images/vegetables/Capsicum-Green.webp",
+          "searchCount": 92,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 34,
+          "name": "Capsicum - Yellow",
+          "price": 120,
+          "originalPrice": 150,
+          "unit": "500g",
+          "brand": "Premium Import",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 65
+            },
+            {
+              "size": "500g",
+              "price": 120
+            }
+          ],
+          "img": "assets/images/vegetables/Capsicum-Yellow.webp",
+          "searchCount": 70,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 35,
+          "name": "Capsicum - Red",
+          "price": 130,
+          "originalPrice": 160,
+          "unit": "500g",
+          "brand": "Premium Import",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 70
+            },
+            {
+              "size": "500g",
+              "price": 130
+            }
+          ],
+          "img": "assets/images/vegetables/Capsicum-Red.webp",
+          "searchCount": 68,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 36,
+          "name": "Lady Finger/Okra",
+          "price": 45,
+          "originalPrice": 55,
+          "unit": "500g",
+          "brand": "Farm Fresh",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 25
+            },
+            {
+              "size": "500g",
+              "price": 45
+            },
+            {
+              "size": "1 kg",
+              "price": 85
+            }
+          ],
+          "img": "assets/images/vegetables/Lady-Finger.webp",
+          "searchCount": 75,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 37,
+          "name": "Ginger",
+          "price": 180,
+          "originalPrice": 220,
+          "unit": "500g",
+          "brand": "Kerala Fresh",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 40
+            },
+            {
+              "size": "250g",
+              "price": 95
+            },
+            {
+              "size": "500g",
+              "price": 180
+            }
+          ],
+          "img": "assets/images/vegetables/Ginger.webp",
+          "searchCount": 110,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 38,
+          "name": "Garlic",
+          "price": 220,
+          "originalPrice": 280,
+          "unit": "500g",
+          "brand": "MP Special",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 50
+            },
+            {
+              "size": "250g",
+              "price": 115
+            },
+            {
+              "size": "500g",
+              "price": 220
+            }
+          ],
+          "img": "assets/images/vegetables/Garlic.webp",
+          "searchCount": 105,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 39,
+          "name": "Green Chilli",
+          "price": 35,
+          "originalPrice": 45,
+          "unit": "200g",
+          "brand": "Local Farm",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 20
+            },
+            {
+              "size": "200g",
+              "price": 35
+            },
+            {
+              "size": "500g",
+              "price": 80
+            }
+          ],
+          "img": "assets/images/vegetables/Green-Chilli.webp",
+          "searchCount": 95,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 40,
+          "name": "Coriander Leaves",
+          "price": 20,
+          "originalPrice": 30,
+          "unit": "100g",
+          "brand": "Organic Greens",
+          "variants": [
+            {
+              "size": "50g",
+              "price": 12
+            },
+            {
+              "size": "100g",
+              "price": 20
+            },
+            {
+              "size": "200g",
+              "price": 35
+            }
+          ],
+          "img": "assets/images/vegetables/Coriander-Leaves.png",
+          "searchCount": 130,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 41,
+          "name": "Mushroom - Button",
+          "price": 90,
+          "originalPrice": 110,
+          "unit": "200g",
+          "brand": "Fresh Greens",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 50
+            },
+            {
+              "size": "200g",
+              "price": 90
+            },
+            {
+              "size": "500g",
+              "price": 210
+            }
+          ],
+          "img": "assets/images/vegetables/Mushroom-Button.webp",
+          "searchCount": 95,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 42,
+          "name": "French Beans",
+          "price": 60,
+          "originalPrice": 75,
+          "unit": "500g",
+          "brand": "Farm Fresh",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 32
+            },
+            {
+              "size": "500g",
+              "price": 60
+            },
+            {
+              "size": "1 kg",
+              "price": 110
+            }
+          ],
+          "img": "assets/images/vegetables/French-Beans.png",
+          "searchCount": 82,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 43,
+          "name": "Beetroot",
+          "price": 50,
+          "originalPrice": 65,
+          "unit": "500g",
+          "brand": "Farm Fresh",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 28
+            },
+            {
+              "size": "500g",
+              "price": 50
+            },
+            {
+              "size": "1 kg",
+              "price": 95
+            }
+          ],
+          "img": "assets/images/vegetables/Beetroot.webp",
+          "searchCount": 75,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 44,
+          "name": "Radish - White",
+          "price": 30,
+          "originalPrice": 40,
+          "unit": "500g",
+          "brand": "Local Farm",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 17
+            },
+            {
+              "size": "500g",
+              "price": 30
+            },
+            {
+              "size": "1 kg",
+              "price": 55
+            }
+          ],
+          "img": "assets/images/vegetables/Radish-White.webp",
+          "searchCount": 68,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 45,
+          "name": "Bottle Gourd",
+          "price": 35,
+          "originalPrice": 45,
+          "unit": "1 pc",
+          "brand": "Farm Fresh",
+          "variants": [
+            {
+              "size": "Small",
+              "price": 25
+            },
+            {
+              "size": "Medium",
+              "price": 35
+            },
+            {
+              "size": "Large",
+              "price": 50
+            }
+          ],
+          "img": "assets/images/vegetables/Bottle-Gourd.png",
+          "searchCount": 72,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "dairy",
+      "products": [
+        {
+          "id": 50,
+          "name": "Amul Milk",
+          "price": 30,
+          "originalPrice": 32,
+          "unit": "500ml",
+          "brand": "Amul",
+          "variants": [
+            {
+              "size": "500ml",
+              "price": 30
+            },
+            {
+              "size": "1 L",
+              "price": 58
+            }
+          ],
+          "img": "assets/images/dairy/amul-milk.jpg",
+          "searchCount": 300,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 51,
+          "name": "Mother Dairy Milk - Full Cream",
+          "price": 35,
+          "originalPrice": 38,
+          "unit": "500ml",
+          "brand": "Mother Dairy",
+          "variants": [
+            {
+              "size": "500ml",
+              "price": 35
+            },
+            {
+              "size": "1 L",
+              "price": 68
+            }
+          ],
+          "img": "assets/images/dairy/Mother-Dairy-Milk-Full-Cream.jpg",
+          "searchCount": 250,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 52,
+          "name": "Amul Paneer",
+          "price": 95,
+          "originalPrice": 110,
+          "unit": "200g",
+          "brand": "Amul",
+          "variants": [
+            {
+              "size": "200g",
+              "price": 95
+            },
+            {
+              "size": "500g",
+              "price": 230
+            },
+            {
+              "size": "1 kg",
+              "price": 450
+            }
+          ],
+          "img": "assets/images/dairy/Amul-Paneer.webp",
+          "searchCount": 180,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 53,
+          "name": "Mother Dairy Paneer",
+          "price": 85,
+          "originalPrice": 100,
+          "unit": "200g",
+          "brand": "Mother Dairy",
+          "variants": [
+            {
+              "size": "200g",
+              "price": 85
+            },
+            {
+              "size": "400g",
+              "price": 165
+            }
+          ],
+          "img": "assets/images/dairy/Mother-Dairy-Paneer.jpg",
+          "searchCount": 150,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 54,
+          "name": "Amul Butter",
+          "price": 58,
+          "originalPrice": 65,
+          "unit": "100g",
+          "brand": "Amul",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 58
+            },
+            {
+              "size": "200g",
+              "price": 110
+            },
+            {
+              "size": "500g",
+              "price": 270
+            }
+          ],
+          "img": "assets/images/dairy/Amul-Butter.png",
+          "searchCount": 200,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 55,
+          "name": "Britannia Cheese Slices",
+          "price": 110,
+          "originalPrice": 130,
+          "unit": "200g",
+          "brand": "Britannia",
+          "variants": [
+            {
+              "size": "100g (5 slices)",
+              "price": 60
+            },
+            {
+              "size": "200g (10 slices)",
+              "price": 110
+            },
+            {
+              "size": "400g (20 slices)",
+              "price": 210
+            }
+          ],
+          "img": "assets/images/dairy/Britannia-Cheese-Slices.webp",
+          "searchCount": 160,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 56,
+          "name": "Amul Cheese Cube",
+          "price": 130,
+          "originalPrice": 150,
+          "unit": "200g",
+          "brand": "Amul",
+          "variants": [
+            {
+              "size": "200g",
+              "price": 130
+            },
+            {
+              "size": "500g",
+              "price": 310
+            }
+          ],
+          "img": "assets/images/dairy/Amul-Cheese-Cube.webp",
+          "searchCount": 140,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 57,
+          "name": "Mother Dairy Curd",
+          "price": 35,
+          "originalPrice": 40,
+          "unit": "400g",
+          "brand": "Mother Dairy",
+          "variants": [
+            {
+              "size": "200g",
+              "price": 20
+            },
+            {
+              "size": "400g",
+              "price": 35
+            },
+            {
+              "size": "1 kg",
+              "price": 80
+            }
+          ],
+          "img": "assets/images/dairy/Mother-Dairy-Curd.webp",
+          "searchCount": 180,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 58,
+          "name": "Amul Dahi",
+          "price": 40,
+          "originalPrice": 45,
+          "unit": "400g",
+          "brand": "Amul",
+          "variants": [
+            {
+              "size": "200g",
+              "price": 22
+            },
+            {
+              "size": "400g",
+              "price": 40
+            },
+            {
+              "size": "1 kg",
+              "price": 95
+            }
+          ],
+          "img": "assets/images/dairy/Amul-Dahi.webp",
+          "searchCount": 160,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 59,
+          "name": "Amul Ghee",
+          "price": 285,
+          "originalPrice": 320,
+          "unit": "500ml",
+          "brand": "Amul",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "200ml",
+              "price": 120
+            },
+            {
+              "size": "500ml",
+              "price": 285
+            },
+            {
+              "size": "1 L",
+              "price": 550
+            }
+          ],
+          "img": "assets/images/dairy/Amul-Ghee.webp",
+          "searchCount": 190,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 60,
+          "name": "Patanjali Ghee",
+          "price": 520,
+          "originalPrice": 580,
+          "unit": "1 L",
+          "brand": "Patanjali",
+          "quality": "Pure",
+          "variants": [
+            {
+              "size": "500ml",
+              "price": 270
+            },
+            {
+              "size": "1 L",
+              "price": 520
+            }
+          ],
+          "img": "assets/images/dairy/Patanjali-Ghee.png",
+          "searchCount": 140,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 61,
+          "name": "Greek Yogurt",
+          "price": 75,
+          "originalPrice": 90,
+          "unit": "150g",
+          "brand": "Epigamia",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "80g",
+              "price": 45
+            },
+            {
+              "size": "150g",
+              "price": 75
+            },
+            {
+              "size": "400g",
+              "price": 180
+            }
+          ],
+          "img": "assets/images/dairy/Greek-Yogurt.jpg",
+          "searchCount": 85,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 62,
+          "name": "Fresh Cream",
+          "price": 65,
+          "originalPrice": 75,
+          "unit": "200ml",
+          "brand": "Amul",
+          "variants": [
+            {
+              "size": "200ml",
+              "price": 65
+            },
+            {
+              "size": "500ml",
+              "price": 150
+            }
+          ],
+          "img": "assets/images/dairy/Fresh-Cream.webp",
+          "searchCount": 70,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 63,
+          "name": "Amul Ice Cream - Vanilla",
+          "price": 85,
+          "originalPrice": 100,
+          "unit": "500ml",
+          "brand": "Amul",
+          "variants": [
+            {
+              "size": "125ml",
+              "price": 25
+            },
+            {
+              "size": "500ml",
+              "price": 85
+            },
+            {
+              "size": "1L",
+              "price": 160
+            }
+          ],
+          "img": "assets/images/dairy/Amul-Ice-Cream-Vanilla.webp",
+          "searchCount": 170,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 64,
+          "name": "Kwality Walls Ice Cream",
+          "price": 95,
+          "originalPrice": 115,
+          "unit": "500ml",
+          "brand": "Kwality Walls",
+          "variants": [
+            {
+              "size": "125ml",
+              "price": 30
+            },
+            {
+              "size": "500ml",
+              "price": 95
+            }
+          ],
+          "img": "assets/images/dairy/Kwality-Walls-Ice-Cream.webp",
+          "searchCount": 155,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "atta",
+      "products": [
+        {
+          "id": 70,
+          "name": "Aashirvaad Whole Wheat Atta",
+          "price": 290,
+          "originalPrice": 340,
+          "unit": "5 kg",
+          "brand": "Aashirvaad",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "1 kg",
+              "price": 62
+            },
+            {
+              "size": "2 kg",
+              "price": 120
+            },
+            {
+              "size": "5 kg",
+              "price": 290
+            },
+            {
+              "size": "10 kg",
+              "price": 565
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 220,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 71,
+          "name": "Fortune Chakki Atta",
+          "price": 265,
+          "originalPrice": 310,
+          "unit": "5 kg",
+          "brand": "Fortune",
+          "variants": [
+            {
+              "size": "1 kg",
+              "price": 56
+            },
+            {
+              "size": "5 kg",
+              "price": 265
+            },
+            {
+              "size": "10 kg",
+              "price": 520
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 180,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 72,
+          "name": "Pillsbury Atta",
+          "price": 275,
+          "originalPrice": 320,
+          "unit": "5 kg",
+          "brand": "Pillsbury",
+          "variants": [
+            {
+              "size": "1 kg",
+              "price": 58
+            },
+            {
+              "size": "5 kg",
+              "price": 275
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 150,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 73,
+          "name": "Aashirvaad Multigrain Atta",
+          "price": 340,
+          "originalPrice": 400,
+          "unit": "5 kg",
+          "brand": "Aashirvaad",
+          "quality": "Health+",
+          "variants": [
+            {
+              "size": "1 kg",
+              "price": 72
+            },
+            {
+              "size": "2 kg",
+              "price": 140
+            },
+            {
+              "size": "5 kg",
+              "price": 340
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 120,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 74,
+          "name": "Maida - Refined Flour",
+          "price": 55,
+          "originalPrice": 65,
+          "unit": "1 kg",
+          "brand": "Fortune",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 30
+            },
+            {
+              "size": "1 kg",
+              "price": 55
+            },
+            {
+              "size": "5 kg",
+              "price": 260
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 140,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 75,
+          "name": "Besan - Gram Flour",
+          "price": 85,
+          "originalPrice": 100,
+          "unit": "1 kg",
+          "brand": "Aashirvaad",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 45
+            },
+            {
+              "size": "1 kg",
+              "price": 85
+            },
+            {
+              "size": "2 kg",
+              "price": 165
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 130,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 76,
+          "name": "Rice Flour",
+          "price": 65,
+          "originalPrice": 80,
+          "unit": "1 kg",
+          "brand": "24 Mantra",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 35
+            },
+            {
+              "size": "1 kg",
+              "price": 65
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 90,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 77,
+          "name": "Ragi Flour",
+          "price": 95,
+          "originalPrice": 115,
+          "unit": "1 kg",
+          "brand": "24 Mantra Organic",
+          "quality": "Organic",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 52
+            },
+            {
+              "size": "1 kg",
+              "price": 95
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 75,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 78,
+          "name": "Corn Flour",
+          "price": 45,
+          "originalPrice": 55,
+          "unit": "500g",
+          "brand": "Fortune",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 25
+            },
+            {
+              "size": "500g",
+              "price": 45
+            },
+            {
+              "size": "1 kg",
+              "price": 85
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 85,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 79,
+          "name": "Semolina / Sooji",
+          "price": 55,
+          "originalPrice": 65,
+          "unit": "1 kg",
+          "brand": "Aashirvaad",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 30
+            },
+            {
+              "size": "1 kg",
+              "price": 55
+            },
+            {
+              "size": "2 kg",
+              "price": 105
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 100,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "soap",
+      "products": [
+        {
+          "id": 80,
+          "name": "Lifebuoy Soap",
+          "price": 35,
+          "originalPrice": 42,
+          "unit": "100g x 4",
+          "brand": "Lifebuoy",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 10
+            },
+            {
+              "size": "100g x 4",
+              "price": 35
+            },
+            {
+              "size": "100g x 8",
+              "price": 68
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 130,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 81,
+          "name": "Dettol Soap",
+          "price": 45,
+          "originalPrice": 55,
+          "unit": "75g x 4",
+          "brand": "Dettol",
+          "variants": [
+            {
+              "size": "75g",
+              "price": 13
+            },
+            {
+              "size": "75g x 4",
+              "price": 45
+            },
+            {
+              "size": "125g x 4",
+              "price": 75
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 150,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 82,
+          "name": "Dove Soap - Original",
+          "price": 65,
+          "originalPrice": 78,
+          "unit": "100g x 3",
+          "brand": "Dove",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 55
+            },
+            {
+              "size": "100g x 3",
+              "price": 65
+            },
+            {
+              "size": "100g x 6",
+              "price": 125
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 180,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 83,
+          "name": "Lux Soap",
+          "price": 40,
+          "originalPrice": 48,
+          "unit": "100g x 4",
+          "brand": "Lux",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 12
+            },
+            {
+              "size": "100g x 4",
+              "price": 40
+            },
+            {
+              "size": "150g x 3",
+              "price": 55
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 140,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 84,
+          "name": "Pears Soap",
+          "price": 85,
+          "originalPrice": 100,
+          "unit": "125g x 3",
+          "brand": "Pears",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "125g",
+              "price": 55
+            },
+            {
+              "size": "125g x 3",
+              "price": 85
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 100,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 85,
+          "name": "Santoor Soap",
+          "price": 35,
+          "originalPrice": 42,
+          "unit": "100g x 4",
+          "brand": "Santoor",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 10
+            },
+            {
+              "size": "100g x 4",
+              "price": 35
+            },
+            {
+              "size": "150g x 3",
+              "price": 50
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 120,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 86,
+          "name": "Himalaya Soap",
+          "price": 50,
+          "originalPrice": 60,
+          "unit": "125g x 3",
+          "brand": "Himalaya",
+          "variants": [
+            {
+              "size": "125g",
+              "price": 20
+            },
+            {
+              "size": "125g x 3",
+              "price": 50
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 110,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 87,
+          "name": "Cinthol Soap",
+          "price": 38,
+          "originalPrice": 45,
+          "unit": "100g x 4",
+          "brand": "Cinthol",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 12
+            },
+            {
+              "size": "100g x 4",
+              "price": 38
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 105,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "biscuit",
+      "products": [
+        {
+          "id": 90,
+          "name": "Parle-G Biscuit",
+          "price": 10,
+          "originalPrice": 12,
+          "unit": "80g",
+          "brand": "Parle",
+          "variants": [
+            {
+              "size": "80g",
+              "price": 10
+            },
+            {
+              "size": "140g",
+              "price": 15
+            },
+            {
+              "size": "800g Family Pack",
+              "price": 65
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 250,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 91,
+          "name": "Good Day - Cashew",
+          "price": 30,
+          "originalPrice": 35,
+          "unit": "200g",
+          "brand": "Britannia",
+          "variants": [
+            {
+              "size": "75g",
+              "price": 15
+            },
+            {
+              "size": "200g",
+              "price": 30
+            },
+            {
+              "size": "600g Family Pack",
+              "price": 85
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 180,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 92,
+          "name": "Oreo Biscuit",
+          "price": 30,
+          "originalPrice": 35,
+          "unit": "120g",
+          "brand": "Cadbury",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "46g",
+              "price": 10
+            },
+            {
+              "size": "120g",
+              "price": 30
+            },
+            {
+              "size": "300g Party Pack",
+              "price": 70
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 200,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 93,
+          "name": "Bourbon Biscuit",
+          "price": 25,
+          "originalPrice": 30,
+          "unit": "150g",
+          "brand": "Britannia",
+          "variants": [
+            {
+              "size": "60g",
+              "price": 10
+            },
+            {
+              "size": "150g",
+              "price": 25
+            },
+            {
+              "size": "400g Family Pack",
+              "price": 60
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 160,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 94,
+          "name": "Marie Gold Biscuit",
+          "price": 35,
+          "originalPrice": 42,
+          "unit": "300g",
+          "brand": "Britannia",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 15
+            },
+            {
+              "size": "300g",
+              "price": 35
+            },
+            {
+              "size": "600g",
+              "price": 65
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 190,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 95,
+          "name": "Hide & Seek - Chocolate",
+          "price": 35,
+          "originalPrice": 42,
+          "unit": "200g",
+          "brand": "Parle",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "75g",
+              "price": 15
+            },
+            {
+              "size": "200g",
+              "price": 35
+            },
+            {
+              "size": "400g",
+              "price": 65
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 170,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 96,
+          "name": "Monaco Biscuit",
+          "price": 30,
+          "originalPrice": 35,
+          "unit": "200g",
+          "brand": "Parle",
+          "variants": [
+            {
+              "size": "75g",
+              "price": 12
+            },
+            {
+              "size": "200g",
+              "price": 30
+            },
+            {
+              "size": "500g",
+              "price": 70
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 140,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 97,
+          "name": "Sunfeast Dark Fantasy",
+          "price": 45,
+          "originalPrice": 55,
+          "unit": "150g",
+          "brand": "Sunfeast",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "75g",
+              "price": 25
+            },
+            {
+              "size": "150g",
+              "price": 45
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 130,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 98,
+          "name": "Digestive Biscuit",
+          "price": 40,
+          "originalPrice": 48,
+          "unit": "300g",
+          "brand": "Britannia",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 18
+            },
+            {
+              "size": "300g",
+              "price": 40
+            },
+            {
+              "size": "600g",
+              "price": 75
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 145,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 99,
+          "name": "Cream Cracker",
+          "price": 35,
+          "originalPrice": 42,
+          "unit": "200g",
+          "brand": "Britannia",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 20
+            },
+            {
+              "size": "200g",
+              "price": 35
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 125,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "cold drink",
+      "products": [
+        {
+          "id": 100,
+          "name": "Coca-Cola",
+          "price": 40,
+          "originalPrice": 45,
+          "unit": "750ml",
+          "brand": "Coca-Cola",
+          "variants": [
+            {
+              "size": "250ml",
+              "price": 20
+            },
+            {
+              "size": "750ml",
+              "price": 40
+            },
+            {
+              "size": "1.5L",
+              "price": 75
+            },
+            {
+              "size": "2L",
+              "price": 95
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 220,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 101,
+          "name": "Pepsi",
+          "price": 40,
+          "originalPrice": 45,
+          "unit": "750ml",
+          "brand": "PepsiCo",
+          "variants": [
+            {
+              "size": "250ml",
+              "price": 20
+            },
+            {
+              "size": "750ml",
+              "price": 40
+            },
+            {
+              "size": "1.5L",
+              "price": 75
+            },
+            {
+              "size": "2L",
+              "price": 95
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1629203851122-3726ecdf080e?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 200,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 102,
+          "name": "Thums Up",
+          "price": 40,
+          "originalPrice": 45,
+          "unit": "750ml",
+          "brand": "Coca-Cola",
+          "variants": [
+            {
+              "size": "250ml",
+              "price": 20
+            },
+            {
+              "size": "750ml",
+              "price": 40
+            },
+            {
+              "size": "1.5L",
+              "price": 75
+            },
+            {
+              "size": "2L",
+              "price": 95
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 180,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 103,
+          "name": "Sprite",
+          "price": 40,
+          "originalPrice": 45,
+          "unit": "750ml",
+          "brand": "Coca-Cola",
+          "variants": [
+            {
+              "size": "250ml",
+              "price": 20
+            },
+            {
+              "size": "750ml",
+              "price": 40
+            },
+            {
+              "size": "1.5L",
+              "price": 75
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 170,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 104,
+          "name": "Fanta Orange",
+          "price": 40,
+          "originalPrice": 45,
+          "unit": "750ml",
+          "brand": "Coca-Cola",
+          "variants": [
+            {
+              "size": "250ml",
+              "price": 20
+            },
+            {
+              "size": "750ml",
+              "price": 40
+            },
+            {
+              "size": "1.5L",
+              "price": 75
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 140,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 105,
+          "name": "7UP",
+          "price": 40,
+          "originalPrice": 45,
+          "unit": "750ml",
+          "brand": "PepsiCo",
+          "variants": [
+            {
+              "size": "250ml",
+              "price": 20
+            },
+            {
+              "size": "750ml",
+              "price": 40
+            },
+            {
+              "size": "1.5L",
+              "price": 75
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 130,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 106,
+          "name": "Mountain Dew",
+          "price": 40,
+          "originalPrice": 45,
+          "unit": "750ml",
+          "brand": "PepsiCo",
+          "variants": [
+            {
+              "size": "250ml",
+              "price": 20
+            },
+            {
+              "size": "750ml",
+              "price": 40
+            },
+            {
+              "size": "1.5L",
+              "price": 75
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 120,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 107,
+          "name": "Maaza Mango",
+          "price": 35,
+          "originalPrice": 40,
+          "unit": "600ml",
+          "brand": "Coca-Cola",
+          "variants": [
+            {
+              "size": "250ml",
+              "price": 20
+            },
+            {
+              "size": "600ml",
+              "price": 35
+            },
+            {
+              "size": "1.2L",
+              "price": 65
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 160,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 108,
+          "name": "Real Fruit Juice - Orange",
+          "price": 80,
+          "originalPrice": 95,
+          "unit": "1L",
+          "brand": "Real",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "200ml",
+              "price": 20
+            },
+            {
+              "size": "1L",
+              "price": 80
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 90,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 109,
+          "name": "Tropicana Orange Juice",
+          "price": 95,
+          "originalPrice": 115,
+          "unit": "1L",
+          "brand": "Tropicana",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "200ml",
+              "price": 25
+            },
+            {
+              "size": "1L",
+              "price": 95
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 85,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 110,
+          "name": "Red Bull Energy Drink",
+          "price": 95,
+          "originalPrice": 110,
+          "unit": "250ml",
+          "brand": "Red Bull",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "250ml",
+              "price": 95
+            },
+            {
+              "size": "4 pack",
+              "price": 360
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 165,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 111,
+          "name": "Monster Energy Drink",
+          "price": 100,
+          "originalPrice": 120,
+          "unit": "500ml",
+          "brand": "Monster",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "250ml",
+              "price": 55
+            },
+            {
+              "size": "500ml",
+              "price": 100
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 145,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "pulses",
+      "products": [
+        {
+          "id": 120,
+          "name": "Toor Dal / Arhar Dal",
+          "price": 145,
+          "originalPrice": 170,
+          "unit": "1 kg",
+          "brand": "Tata Sampann",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 78
+            },
+            {
+              "size": "1 kg",
+              "price": 145
+            },
+            {
+              "size": "2 kg",
+              "price": 280
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 200,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 121,
+          "name": "Moong Dal - Yellow",
+          "price": 135,
+          "originalPrice": 160,
+          "unit": "1 kg",
+          "brand": "Tata Sampann",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 72
+            },
+            {
+              "size": "1 kg",
+              "price": 135
+            },
+            {
+              "size": "2 kg",
+              "price": 260
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 170,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 122,
+          "name": "Moong Dal - Green Whole",
+          "price": 120,
+          "originalPrice": 145,
+          "unit": "1 kg",
+          "brand": "24 Mantra",
+          "quality": "Organic",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 65
+            },
+            {
+              "size": "1 kg",
+              "price": 120
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 100,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 123,
+          "name": "Chana Dal",
+          "price": 110,
+          "originalPrice": 130,
+          "unit": "1 kg",
+          "brand": "Fortune",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 58
+            },
+            {
+              "size": "1 kg",
+              "price": 110
+            },
+            {
+              "size": "2 kg",
+              "price": 210
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 160,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 124,
+          "name": "Masoor Dal",
+          "price": 105,
+          "originalPrice": 125,
+          "unit": "1 kg",
+          "brand": "Tata Sampann",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 55
+            },
+            {
+              "size": "1 kg",
+              "price": 105
+            },
+            {
+              "size": "2 kg",
+              "price": 200
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 150,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 125,
+          "name": "Urad Dal - Black",
+          "price": 160,
+          "originalPrice": 190,
+          "unit": "1 kg",
+          "brand": "BB Popular",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 85
+            },
+            {
+              "size": "1 kg",
+              "price": 160
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 130,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 126,
+          "name": "Urad Dal - White",
+          "price": 175,
+          "originalPrice": 210,
+          "unit": "1 kg",
+          "brand": "Tata Sampann",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 92
+            },
+            {
+              "size": "1 kg",
+              "price": 175
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 110,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 127,
+          "name": "Rajma - Red Kidney Beans",
+          "price": 165,
+          "originalPrice": 195,
+          "unit": "1 kg",
+          "brand": "Fortune",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 88
+            },
+            {
+              "size": "1 kg",
+              "price": 165
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 140,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 128,
+          "name": "Kabuli Chana - White Chickpeas",
+          "price": 155,
+          "originalPrice": 185,
+          "unit": "1 kg",
+          "brand": "BB Popular",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 82
+            },
+            {
+              "size": "1 kg",
+              "price": 155
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 120,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 129,
+          "name": "Black Gram / Urad Dal Whole",
+          "price": 140,
+          "originalPrice": 170,
+          "unit": "1 kg",
+          "brand": "Tata Sampann",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 75
+            },
+            {
+              "size": "1 kg",
+              "price": 140
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 100,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "chocolate",
+      "products": [
+        {
+          "id": 140,
+          "name": "Cadbury Dairy Milk",
+          "price": 40,
+          "originalPrice": 45,
+          "unit": "50g",
+          "brand": "Cadbury",
+          "variants": [
+            {
+              "size": "13g",
+              "price": 10
+            },
+            {
+              "size": "50g",
+              "price": 40
+            },
+            {
+              "size": "110g",
+              "price": 85
+            },
+            {
+              "size": "160g Silk",
+              "price": 160
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 250,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 141,
+          "name": "Cadbury Dairy Milk Silk",
+          "price": 95,
+          "originalPrice": 110,
+          "unit": "60g",
+          "brand": "Cadbury",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "60g",
+              "price": 95
+            },
+            {
+              "size": "150g",
+              "price": 220
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 200,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 142,
+          "name": "KitKat",
+          "price": 40,
+          "originalPrice": 45,
+          "unit": "37g",
+          "brand": "Nestle",
+          "variants": [
+            {
+              "size": "12g (2 finger)",
+              "price": 10
+            },
+            {
+              "size": "37g (4 finger)",
+              "price": 40
+            },
+            {
+              "size": "50g Family Pack",
+              "price": 55
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 180,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 143,
+          "name": "5 Star",
+          "price": 30,
+          "originalPrice": 35,
+          "unit": "40g",
+          "brand": "Cadbury",
+          "variants": [
+            {
+              "size": "20g",
+              "price": 15
+            },
+            {
+              "size": "40g",
+              "price": 30
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 150,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 144,
+          "name": "Snickers",
+          "price": 50,
+          "originalPrice": 60,
+          "unit": "50g",
+          "brand": "Mars",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "22g",
+              "price": 25
+            },
+            {
+              "size": "50g",
+              "price": 50
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 160,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 145,
+          "name": "Perk",
+          "price": 15,
+          "originalPrice": 18,
+          "unit": "22g",
+          "brand": "Cadbury",
+          "variants": [
+            {
+              "size": "13g",
+              "price": 10
+            },
+            {
+              "size": "22g",
+              "price": 15
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 120,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 146,
+          "name": "Ferrero Rocher",
+          "price": 320,
+          "originalPrice": 380,
+          "unit": "16 pcs",
+          "brand": "Ferrero",
+          "quality": "Premium Gift",
+          "variants": [
+            {
+              "size": "3 pcs",
+              "price": 99
+            },
+            {
+              "size": "8 pcs",
+              "price": 180
+            },
+            {
+              "size": "16 pcs",
+              "price": 320
+            },
+            {
+              "size": "24 pcs",
+              "price": 450
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 90,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 147,
+          "name": "Munch",
+          "price": 10,
+          "originalPrice": 12,
+          "unit": "23g",
+          "brand": "Nestle",
+          "variants": [
+            {
+              "size": "10g",
+              "price": 5
+            },
+            {
+              "size": "23g",
+              "price": 10
+            },
+            {
+              "size": "Munch Max 42g",
+              "price": 20
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 170,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 148,
+          "name": "Gems",
+          "price": 20,
+          "originalPrice": 25,
+          "unit": "18g",
+          "brand": "Cadbury",
+          "variants": [
+            {
+              "size": "8.5g",
+              "price": 10
+            },
+            {
+              "size": "18g",
+              "price": 20
+            },
+            {
+              "size": "Giant Box 75g",
+              "price": 75
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 140,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 149,
+          "name": "Toblerone",
+          "price": 180,
+          "originalPrice": 220,
+          "unit": "100g",
+          "brand": "Toblerone",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "50g",
+              "price": 95
+            },
+            {
+              "size": "100g",
+              "price": 180
+            },
+            {
+              "size": "200g",
+              "price": 340
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 125,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 150,
+          "name": "Lindt Chocolate",
+          "price": 250,
+          "originalPrice": 300,
+          "unit": "100g",
+          "brand": "Lindt",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "50g",
+              "price": 130
+            },
+            {
+              "size": "100g",
+              "price": 250
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 115,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "rice",
+      "products": [
+        {
+          "id": 160,
+          "name": "India Gate Basmati Rice - Classic",
+          "price": 450,
+          "originalPrice": 520,
+          "unit": "5 kg",
+          "brand": "India Gate",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "1 kg",
+              "price": 98
+            },
+            {
+              "size": "5 kg",
+              "price": 450
+            },
+            {
+              "size": "10 kg",
+              "price": 880
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 180,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 161,
+          "name": "India Gate Basmati Rice - Super",
+          "price": 520,
+          "originalPrice": 600,
+          "unit": "5 kg",
+          "brand": "India Gate",
+          "quality": "Super Premium",
+          "variants": [
+            {
+              "size": "1 kg",
+              "price": 110
+            },
+            {
+              "size": "5 kg",
+              "price": 520
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 150,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 162,
+          "name": "Fortune Everyday Basmati",
+          "price": 380,
+          "originalPrice": 440,
+          "unit": "5 kg",
+          "brand": "Fortune",
+          "variants": [
+            {
+              "size": "1 kg",
+              "price": 82
+            },
+            {
+              "size": "5 kg",
+              "price": 380
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 160,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 163,
+          "name": "Sona Masoori Rice",
+          "price": 320,
+          "originalPrice": 380,
+          "unit": "5 kg",
+          "brand": "BB Popular",
+          "variants": [
+            {
+              "size": "1 kg",
+              "price": 68
+            },
+            {
+              "size": "5 kg",
+              "price": 320
+            },
+            {
+              "size": "10 kg",
+              "price": 620
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 170,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 164,
+          "name": "Brown Rice",
+          "price": 280,
+          "originalPrice": 330,
+          "unit": "5 kg",
+          "brand": "24 Mantra",
+          "quality": "Organic",
+          "variants": [
+            {
+              "size": "1 kg",
+              "price": 60
+            },
+            {
+              "size": "5 kg",
+              "price": 280
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 120,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 165,
+          "name": "Red Rice",
+          "price": 300,
+          "originalPrice": 350,
+          "unit": "5 kg",
+          "brand": "24 Mantra Organic",
+          "quality": "Organic",
+          "variants": [
+            {
+              "size": "1 kg",
+              "price": 65
+            },
+            {
+              "size": "5 kg",
+              "price": 300
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 95,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "oil",
+      "products": [
+        {
+          "id": 170,
+          "name": "Fortune Sunflower Oil",
+          "price": 180,
+          "originalPrice": 210,
+          "unit": "1 L",
+          "brand": "Fortune",
+          "variants": [
+            {
+              "size": "1 L",
+              "price": 180
+            },
+            {
+              "size": "2 L",
+              "price": 350
+            },
+            {
+              "size": "5 L",
+              "price": 860
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 180,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 171,
+          "name": "Saffola Gold Oil",
+          "price": 240,
+          "originalPrice": 280,
+          "unit": "1 L",
+          "brand": "Saffola",
+          "quality": "Health+",
+          "variants": [
+            {
+              "size": "1 L",
+              "price": 240
+            },
+            {
+              "size": "2 L",
+              "price": 460
+            },
+            {
+              "size": "5 L",
+              "price": 1120
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 150,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 172,
+          "name": "Fortune Mustard Oil",
+          "price": 190,
+          "originalPrice": 220,
+          "unit": "1 L",
+          "brand": "Fortune",
+          "variants": [
+            {
+              "size": "1 L",
+              "price": 190
+            },
+            {
+              "size": "2 L",
+              "price": 370
+            },
+            {
+              "size": "5 L",
+              "price": 900
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 140,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 173,
+          "name": "Oleev Olive Oil",
+          "price": 350,
+          "originalPrice": 420,
+          "unit": "500ml",
+          "brand": "Oleev",
+          "quality": "Extra Virgin",
+          "variants": [
+            {
+              "size": "250ml",
+              "price": 190
+            },
+            {
+              "size": "500ml",
+              "price": 350
+            },
+            {
+              "size": "1 L",
+              "price": 680
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 80,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 174,
+          "name": "Fortune Rice Bran Oil",
+          "price": 195,
+          "originalPrice": 230,
+          "unit": "1 L",
+          "brand": "Fortune",
+          "quality": "Health",
+          "variants": [
+            {
+              "size": "1 L",
+              "price": 195
+            },
+            {
+              "size": "2 L",
+              "price": 380
+            },
+            {
+              "size": "5 L",
+              "price": 930
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 110,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 175,
+          "name": "Coconut Oil",
+          "price": 220,
+          "originalPrice": 260,
+          "unit": "1 L",
+          "brand": "Parachute",
+          "variants": [
+            {
+              "size": "500ml",
+              "price": 115
+            },
+            {
+              "size": "1 L",
+              "price": 220
+            },
+            {
+              "size": "2 L",
+              "price": 420
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 160,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 176,
+          "name": "Groundnut Oil",
+          "price": 200,
+          "originalPrice": 240,
+          "unit": "1 L",
+          "brand": "Fortune",
+          "variants": [
+            {
+              "size": "1 L",
+              "price": 200
+            },
+            {
+              "size": "2 L",
+              "price": 390
+            },
+            {
+              "size": "5 L",
+              "price": 950
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 130,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "spices",
+      "products": [
+        {
+          "id": 180,
+          "name": "Tata Salt",
+          "price": 24,
+          "originalPrice": 28,
+          "unit": "1 kg",
+          "brand": "Tata",
+          "variants": [
+            {
+              "size": "1 kg",
+              "price": 24
+            },
+            {
+              "size": "2 kg",
+              "price": 46
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 200,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 181,
+          "name": "MDH Garam Masala",
+          "price": 95,
+          "originalPrice": 115,
+          "unit": "100g",
+          "brand": "MDH",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "50g",
+              "price": 52
+            },
+            {
+              "size": "100g",
+              "price": 95
+            },
+            {
+              "size": "500g",
+              "price": 450
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 180,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 182,
+          "name": "Everest Turmeric Powder",
+          "price": 65,
+          "originalPrice": 78,
+          "unit": "200g",
+          "brand": "Everest",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 35
+            },
+            {
+              "size": "200g",
+              "price": 65
+            },
+            {
+              "size": "500g",
+              "price": 155
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 170,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 183,
+          "name": "Everest Red Chilli Powder",
+          "price": 70,
+          "originalPrice": 85,
+          "unit": "200g",
+          "brand": "Everest",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 38
+            },
+            {
+              "size": "200g",
+              "price": 70
+            },
+            {
+              "size": "500g",
+              "price": 165
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 160,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 184,
+          "name": "MDH Chole Masala",
+          "price": 55,
+          "originalPrice": 68,
+          "unit": "100g",
+          "brand": "MDH",
+          "variants": [
+            {
+              "size": "50g",
+              "price": 30
+            },
+            {
+              "size": "100g",
+              "price": 55
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 140,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 185,
+          "name": "Everest Coriander Powder",
+          "price": 55,
+          "originalPrice": 68,
+          "unit": "200g",
+          "brand": "Everest",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 30
+            },
+            {
+              "size": "200g",
+              "price": 55
+            },
+            {
+              "size": "500g",
+              "price": 130
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 130,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 186,
+          "name": "Black Pepper Powder",
+          "price": 145,
+          "originalPrice": 175,
+          "unit": "100g",
+          "brand": "MDH",
+          "quality": "Premium",
+          "variants": [
+            {
+              "size": "50g",
+              "price": 78
+            },
+            {
+              "size": "100g",
+              "price": 145
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 100,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 187,
+          "name": "Cumin Seeds / Jeera",
+          "price": 180,
+          "originalPrice": 220,
+          "unit": "200g",
+          "brand": "Tata Sampann",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 95
+            },
+            {
+              "size": "200g",
+              "price": 180
+            },
+            {
+              "size": "500g",
+              "price": 430
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 150,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 188,
+          "name": "Fennel Seeds / Saunf",
+          "price": 160,
+          "originalPrice": 190,
+          "unit": "200g",
+          "brand": "Tata Sampann",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 85
+            },
+            {
+              "size": "200g",
+              "price": 160
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 120,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 189,
+          "name": "Fenugreek Seeds / Methi",
+          "price": 85,
+          "originalPrice": 100,
+          "unit": "200g",
+          "brand": "Everest",
+          "variants": [
+            {
+              "size": "100g",
+              "price": 45
+            },
+            {
+              "size": "200g",
+              "price": 85
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 110,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "beverages",
+      "products": [
+        {
+          "id": 200,
+          "name": "Green Tea - Lemon",
+          "price": 150,
+          "originalPrice": 180,
+          "unit": "25 bags",
+          "brand": "Lipton",
+          "variants": [
+            {
+              "size": "10 bags",
+              "price": 70
+            },
+            {
+              "size": "25 bags",
+              "price": 150
+            },
+            {
+              "size": "50 bags",
+              "price": 280
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1517685352821-92cf88aee5a5?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 120,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 205,
+          "name": "Black Coffee - Instant",
+          "price": 250,
+          "originalPrice": 300,
+          "unit": "100g",
+          "brand": "Nescafe",
+          "variants": [
+            {
+              "size": "50g",
+              "price": 130
+            },
+            {
+              "size": "100g",
+              "price": 250
+            },
+            {
+              "size": "200g",
+              "price": 480
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1517685352821-92cf88aee5a5?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 140,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 210,
+          "name": "Tata Tea Gold",
+          "price": 180,
+          "originalPrice": 210,
+          "unit": "500g",
+          "brand": "Tata",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 95
+            },
+            {
+              "size": "500g",
+              "price": 180
+            },
+            {
+              "size": "1 kg",
+              "price": 350
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1517685352821-92cf88aee5a5?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 190,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 211,
+          "name": "Red Label Tea",
+          "price": 165,
+          "originalPrice": 195,
+          "unit": "500g",
+          "brand": "Brooke Bond",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 88
+            },
+            {
+              "size": "500g",
+              "price": 165
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1517685352821-92cf88aee5a5?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 175,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 212,
+          "name": "Nescafe Classic Coffee",
+          "price": 280,
+          "originalPrice": 330,
+          "unit": "100g",
+          "brand": "Nescafe",
+          "variants": [
+            {
+              "size": "50g",
+              "price": 145
+            },
+            {
+              "size": "100g",
+              "price": 280
+            },
+            {
+              "size": "200g",
+              "price": 540
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1517685352821-92cf88aee5a5?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 200,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "snacks",
+      "products": [
+        {
+          "id": 201,
+          "name": "Potato Chips - Classic Salted",
+          "price": 30,
+          "originalPrice": 35,
+          "unit": "52g",
+          "brand": "Lay's",
+          "variants": [
+            {
+              "size": "25g",
+              "price": 15
+            },
+            {
+              "size": "52g",
+              "price": 30
+            },
+            {
+              "size": "150g",
+              "price": 85
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 200,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 206,
+          "name": "Nachos - Cheese Flavor",
+          "price": 90,
+          "originalPrice": 110,
+          "unit": "150g",
+          "brand": "Doritos",
+          "variants": [
+            {
+              "size": "50g",
+              "price": 40
+            },
+            {
+              "size": "150g",
+              "price": 90
+            },
+            {
+              "size": "300g",
+              "price": 170
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 180,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "baby care",
+      "products": [
+        {
+          "id": 202,
+          "name": "Baby Diapers - Medium",
+          "price": 550,
+          "originalPrice": 600,
+          "unit": "Pack of 40",
+          "brand": "Pampers",
+          "variants": [
+            {
+              "size": "Small (S)",
+              "price": 500
+            },
+            {
+              "size": "Medium (M)",
+              "price": 550
+            },
+            {
+              "size": "Large (L)",
+              "price": 600
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 90,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 207,
+          "name": "Baby Wipes - Aloe Vera",
+          "price": 150,
+          "originalPrice": 180,
+          "unit": "Pack of 72",
+          "brand": "Huggies",
+          "variants": [
+            {
+              "size": "Pack of 40",
+              "price": 90
+            },
+            {
+              "size": "Pack of 72",
+              "price": 150
+            },
+            {
+              "size": "Pack of 120",
+              "price": 220
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 100,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "pet care",
+      "products": [
+        {
+          "id": 203,
+          "name": "Dog Food - Chicken Flavor",
+          "price": 1200,
+          "originalPrice": 1400,
+          "unit": "5 kg",
+          "brand": "Pedigree",
+          "variants": [
+            {
+              "size": "1 kg",
+              "price": 300
+            },
+            {
+              "size": "5 kg",
+              "price": 1200
+            },
+            {
+              "size": "10 kg",
+              "price": 2200
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 80,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 208,
+          "name": "Cat Food - Tuna Flavor",
+          "price": 950,
+          "originalPrice": 1100,
+          "unit": "3 kg",
+          "brand": "Whiskas",
+          "variants": [
+            {
+              "size": "1 kg",
+              "price": 350
+            },
+            {
+              "size": "3 kg",
+              "price": 950
+            },
+            {
+              "size": "5 kg",
+              "price": 1500
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 90,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "household essentials",
+      "products": [
+        {
+          "id": 204,
+          "name": "Dishwashing Liquid - Lemon",
+          "price": 99,
+          "originalPrice": 120,
+          "unit": "750ml",
+          "brand": "Vim",
+          "variants": [
+            {
+              "size": "500ml",
+              "price": 70
+            },
+            {
+              "size": "750ml",
+              "price": 99
+            },
+            {
+              "size": "1.5L",
+              "price": 180
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 110,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 209,
+          "name": "Laundry Detergent - Lavender",
+          "price": 350,
+          "originalPrice": 400,
+          "unit": "2 kg",
+          "brand": "Surf Excel",
+          "variants": [
+            {
+              "size": "1 kg",
+              "price": 180
+            },
+            {
+              "size": "2 kg",
+              "price": 350
+            },
+            {
+              "size": "5 kg",
+              "price": 800
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 120,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "bakery",
+      "products": [
+        {
+          "id": 220,
+          "name": "Bread - White",
+          "price": 35,
+          "originalPrice": 40,
+          "unit": "400g",
+          "brand": "Britannia",
+          "variants": [
+            {
+              "size": "200g",
+              "price": 20
+            },
+            {
+              "size": "400g",
+              "price": 35
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 250,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 221,
+          "name": "Bread - Brown",
+          "price": 40,
+          "originalPrice": 48,
+          "unit": "400g",
+          "brand": "Britannia",
+          "quality": "Health+",
+          "variants": [
+            {
+              "size": "200g",
+              "price": 22
+            },
+            {
+              "size": "400g",
+              "price": 40
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 180,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 222,
+          "name": "Croissant",
+          "price": 45,
+          "originalPrice": 55,
+          "unit": "2 pcs",
+          "brand": "Britannia",
+          "variants": [
+            {
+              "size": "1 pc",
+              "price": 25
+            },
+            {
+              "size": "2 pcs",
+              "price": 45
+            },
+            {
+              "size": "4 pcs",
+              "price": 85
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 140,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "meat",
+      "products": [
+        {
+          "id": 230,
+          "name": "Chicken - Whole",
+          "price": 250,
+          "originalPrice": 280,
+          "unit": "1 kg",
+          "brand": "Fresh Poultry",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 130
+            },
+            {
+              "size": "1 kg",
+              "price": 250
+            },
+            {
+              "size": "2 kg",
+              "price": 480
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 180,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 231,
+          "name": "Chicken - Boneless",
+          "price": 320,
+          "originalPrice": 360,
+          "unit": "500g",
+          "brand": "Fresh Poultry",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 165
+            },
+            {
+              "size": "500g",
+              "price": 320
+            },
+            {
+              "size": "1 kg",
+              "price": 620
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 160,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 232,
+          "name": "Mutton - Curry Cut",
+          "price": 650,
+          "originalPrice": 720,
+          "unit": "1 kg",
+          "brand": "Fresh Meat",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 330
+            },
+            {
+              "size": "1 kg",
+              "price": 650
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 120,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "seafood",
+      "products": [
+        {
+          "id": 240,
+          "name": "Prawns - Medium",
+          "price": 450,
+          "originalPrice": 520,
+          "unit": "500g",
+          "brand": "Fresh Catch",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 230
+            },
+            {
+              "size": "500g",
+              "price": 450
+            },
+            {
+              "size": "1 kg",
+              "price": 880
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 100,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 241,
+          "name": "Fish - Rohu",
+          "price": 280,
+          "originalPrice": 320,
+          "unit": "1 kg",
+          "brand": "Fresh Catch",
+          "variants": [
+            {
+              "size": "500g",
+              "price": 145
+            },
+            {
+              "size": "1 kg",
+              "price": 280
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 130,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "frozen foods",
+      "products": [
+        {
+          "id": 250,
+          "name": "Frozen Peas",
+          "price": 120,
+          "originalPrice": 150,
+          "unit": "500g",
+          "brand": "McCain",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 65
+            },
+            {
+              "size": "500g",
+              "price": 120
+            },
+            {
+              "size": "1 kg",
+              "price": 230
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 110,
+          "inStock": true,
+          "feedbacks": []
+        },
+        {
+          "id": 251,
+          "name": "Frozen Corn",
+          "price": 100,
+          "originalPrice": 125,
+          "unit": "500g",
+          "brand": "McCain",
+          "variants": [
+            {
+              "size": "250g",
+              "price": 55
+            },
+            {
+              "size": "500g",
+              "price": 100
+            }
+          ],
+          "img": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=400&q=80",
+          "searchCount": 95,
+          "inStock": true,
+          "feedbacks": []
+        }
+      ]
+    }
+  ]
+}

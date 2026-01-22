@@ -1,0 +1,61 @@
+<div class="header-container nav navbar-dark">
+    <div class="header-left">
+        <h1 class="heading-level-1">GRAIN'S MART</h1>
+        <h4 class="heading-level-2">Fresh Groceries Delivered</h4>
+    </div>
+
+    <div class="select-location">
+        <span class="location-1">12 Mins Delivery to</span>
+        <span class="location-2">Select Your Location <span>&nbsp;</span>
+            <i class="fa fa-caret-down"></i>
+        </span>
+    </div>
+
+    <div class="header-right">
+        <div class="search-item">
+            <i class="fa fa-search"></i>
+            <input type="text" id="search-box" name="search-box" class="search-bar flex-1"
+                placeholder="Search for products, brands and more" autocomplete="off" />
+        </div>
+
+
+        <div class="home" role="navigation">
+            <a class="item-col" routerLink="/" aria-label="Home">
+                <i class="fa fa-home" aria-hidden="true"></i>
+                Home</a>
+        </div>
+        <div class="categories" role="navigation">
+            <a class="item-col" routerLink="categories" aria-label="Categories">
+                <i class="fa fa-list" aria-hidden="true"></i>
+                Categories</a>
+        </div>
+        <div class="cart" role="navigation">
+            <a class="item-col" routerLink="cart" aria-label="Cart">
+                <i class="fa fa-shopping-cart" aria-hidden="true"></i>
+                Cart</a>
+        </div>
+        <div class="profile" role="navigation">
+            @if(checkLogin()){
+                <a class="item-col" routerLink="profile" aria-label="Profile">
+                <i class="fa fa-user" aria-hidden="true"></i>
+                Profile</a>
+            } @else{
+                <a class="item-col" routerLink="login" aria-label="Profile">
+                <i class="fa fa-sign-in" aria-hidden="true"></i>
+                Login</a>
+            }  
+        </div>
+
+        <div class="wishlist" role="navigation">
+            <a class="item-col" routerLink="wishlist" aria-label="Wishlist">
+                <i class="fa fa-heart"></i>
+                Wishlist</a>
+        </div>
+        <div class="notification" role="navigation">
+            <a class="item-col" routerLink="notifications" aria-label="Notifications">
+                <i class="fa fa-bell"></i>
+                Notifications</a>
+        </div>
+    </div>
+
+</div>

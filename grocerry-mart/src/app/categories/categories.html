@@ -1,0 +1,68 @@
+<div class="example-container">
+  <mat-sidenav-container class="example-sidenav-container">
+    <mat-sidenav #snav [mode]="(isMobile$ | async) ? 'over' : 'side'" [opened]="(isMobile$ | async)"
+      [fixedInViewport]="false" class="sidenav">
+      <mat-toolbar><span>Categories</span></mat-toolbar>
+      <mat-nav-list class="side-nav-list">
+        @for(category of categoriesList; track category.id){
+        <a class="side-nav-item" mat-list-item routerLink="."
+          [class.selected]="category===selectedCategory" (click)="selectCategory(category)">{{category.name |
+          titlecase}}</a>
+        }
+      </mat-nav-list>
+    </mat-sidenav>
+
+    <mat-sidenav-content>
+      <mat-toolbar>
+        <button mat-icon-button (click)="snav.toggle()">
+          <mat-icon>menu</mat-icon>
+        </button>
+        <span>{{selectedCategory?.products?.length || (productList$ | async)?.length}}</span>
+        <span>&nbsp;</span>
+        <span>{{selectedCategory?.name || 'Products' | titlecase}}</span>
+      </mat-toolbar>
+
+      <div class="content-padding">
+        <div class="product-grid">
+          @if (selectedCategory) {
+            @for(product of selectedCategory.products; track product.id){
+              <div class="product-category product-card">
+                <div class="product-image">
+                  <img [src]="product.img" [alt]="product.name">
+                </div>
+                <div class="product-details">
+                  <h3>{{product.name}}</h3>
+                  <p class="price">Price: {{product.price | currency:'INR'}}</p>
+                  <p class="brand">Brand: {{product.brand}}</p>
+                </div>
+                <div class="add-cart-btn">
+                  <button mat-raised-button class="add-btn" (click)="addToCart(product)">
+                    <mat-icon>add_shopping_cart</mat-icon>ADD</button>
+                </div>
+              </div>
+            }
+          }@else if(((productList$ | async)?.length ?? 0) > 0) {
+            @for(product of productList$ | async; track product.id){
+              <div class="product-category product-card">
+                <div class="product-image">
+                  <img [src]="product.img" [alt]="product.name">
+                </div>
+                <div class="product-details"> `
+                  <h3>{{product.name}}</h3>
+                  <p class="price">Price: {{product.price | currency:'INR'}}</p>
+                  <p class="brand">Brand: {{product.brand}}</p>
+                </div>
+                <div class="add-cart-btn">
+                  <button mat-raised-button class="add-btn" (click)="addToCart(product)">
+                    <mat-icon>add_shopping_cart</mat-icon>ADD</button>
+                </div>
+              </div>
+            }
+          }@else {
+          <p>Loading products...</p>
+          }
+        </div>
+      </div>
+    </mat-sidenav-content>
+  </mat-sidenav-container>
+</div>

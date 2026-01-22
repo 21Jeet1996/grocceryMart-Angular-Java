@@ -1,0 +1,39 @@
+<div class="cart-item-container">
+    @for(cart of cart$(); track cart.id){
+    <div class="cart-item-list">
+        <div class="cart-item flex-align-center">
+            <div class="cart-item-thumbnail">
+                <img [src]="cart.product.img" [alt]="cart.product.name">
+            </div>
+            <div class="cart-item-details flex-between">
+                <div class="cart-item-name-brand">
+                    <div class="item-name"><span>{{cart.product.name}}</span></div>
+                    <div class="item-brand"><span>{{cart.product.brand}}</span></div>
+                    <div class="item-unit"><span>{{cart.product.unit}}</span> </div>
+                </div>
+                <div class="cart-item-price-quantity flex-align-center">
+                    <div class="set-item-quantity-wrapper flex-align-center">
+                        <div class="set-ite-quantity flex-between">
+                            <button class="btn-minus flex-center"
+                                (click)="updateCartProductQuantity(-1,cart.product)"><span>-</span></button>
+                            <div class="quantity">
+                                <span>{{cart.quantity}}</span>
+                            </div>
+                            <button class="btn-plus flex-center"
+                                (click)="updateCartProductQuantity(1,cart.product)"><span>+</span></button>
+                        </div>
+                    </div>
+                    <div class="item-price-section">
+                        <div class="current-price">
+                            <span>{{cart.product.price}}</span>
+                        </div>
+                        <div class="original-price" *ngIf="cart.product.originalPrice">
+                            <span>{{cart.product.originalPrice}}</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    }
+</div>

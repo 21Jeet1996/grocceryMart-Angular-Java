@@ -1,0 +1,170 @@
+<div class="cart-container">
+    <div class="cart-header cart-card flex-between">
+        <div class="flex-center gap-item header-left">
+            <div class="cart-icon-wrapper flex-center">
+                <span class="cart-icon"><i class="fa fa-shopping-cart" aria-hidden="true"></i></span>
+            </div>
+
+            <div class="card-title-section">
+                <h1 class="cart-heading">Your Shopping Cart</h1>
+                <p class="cart-subheading">Review your items before checkout</p>
+            </div>
+        </div>
+
+        <div class="cart-steps">
+            <mat-horizontal-stepper [selectedIndex]="selectIndex()">
+                <!-- Step 1: Bag -->
+                <mat-step label="cart">
+                </mat-step>
+
+                <!-- Step 2: Address -->
+                <mat-step label="Address">
+                </mat-step>
+
+                <!-- Step 3: Payment -->
+                <mat-step label="Payment">
+                </mat-step>
+            </mat-horizontal-stepper>
+
+        </div>
+
+        <div class="secure-badge flex-center gap-item">
+            <mat-icon>verified_user</mat-icon>
+            <span>100% Secure</span>
+        </div>
+    </div>
+    <div class="cart-main-container">
+        @if(cart$().length>0){
+        <div class="cart-main-container">
+            <div class="cart-item-section cart-item-alignment cart-card">
+                @if (selectIndex()===0) {
+                <!-- <div class="cart-item-container">
+                    @for(cart of cart$(); track cart.id){
+                    <div class="cart-item-list">
+                        <div class="cart-item flex-align-center">
+                            <div class="cart-item-thumbnail">
+                                <img [src]="cart.product.img" [alt]="cart.product.name">
+                            </div>
+                            <div class="cart-item-details flex-between">
+                                <div class="cart-item-name-brand">
+                                    <div class="item-name"><span>{{cart.product.name}}</span></div>
+                                    <div class="item-brand"><span>{{cart.product.brand}}</span></div>
+                                    <div class="item-unit"><span>{{cart.product.unit}}</span> </div>
+                                </div>
+                                <div class="cart-item-price-quantity flex-align-center">
+                                    <div class="set-item-quantity-wrapper flex-align-center">
+                                        <div class="set-ite-quantity flex-between">
+                                            <button class="btn-minus flex-center"
+                                                (click)="updateCartProductQuantity(-1,cart.product)"><span>-</span></button>
+                                            <div class="quantity">
+                                                <span>{{cart.quantity}}</span>
+                                            </div>
+                                            <button class="btn-plus flex-center"
+                                                (click)="updateCartProductQuantity(1,cart.product)"><span>+</span></button>
+                                        </div>
+                                    </div>
+                                    <div class="item-price-section">
+                                        <div class="current-price">
+                                            <span>{{cart.product.price}}</span>
+                                        </div>
+                                        <div class="original-price" *ngIf="cart.product.originalPrice">
+                                            <span>{{cart.product.originalPrice}}</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    }
+                </div> -->
+                <app-cart-item-component></app-cart-item-component>
+                }@else if(selectIndex()===1) {
+                <app-address-component></app-address-component>
+                }@else if (selectIndex()===2) {
+                <app-payment-component></app-payment-component>
+                }
+
+            </div>
+            <div class="cart-item-bill-section cart-item-alignment cart-card">
+                @if(selectIndex()===0){
+                <div class="coupons">
+                    <h4 class="coupon-heading">COUPONS</h4>
+                    <div class="flex-between">
+                        <p class="coupon-text flex-align-center">
+                            <span class="coupon-icon flex-center"><i class="fa-solid fa-percent"></i></span>
+                            Apply Coupons
+                        </p>
+                        <button class="coupon-apply-btn">
+                            <span>APPLY</span>
+                        </button>
+                    </div>
+                </div>
+                }
+
+                <div class="order-bill-section">
+                    <div class="bill-heading">
+                        <span>PRICE DETAILS ({{cart$().length}} Items)</span>
+                    </div>
+                    <div class="bill-details-container">
+                        <div class="flex-between row-padding bill-row">
+                            <span>Total MRP</span>
+                            <span>{{100 | currency:'INR'}}</span>
+                        </div>
+                        <div class="flex-between row-padding bill-row">
+                            <span>Discount on MRP</span>
+                            <span class="text-primary">- {{100 | currency:'INR'}}</span>
+                        </div>
+                        <div class="flex-between row-padding bill-row">
+                            <span>Coupon Discount</span>
+                            <span class="text-primary">- {{100 | currency:'INR'}}</span>
+                        </div>
+                        <div class="flex-between row-padding bill-row">
+                            <span>Platform Fee</span>
+                            <span>{{100 | currency:'INR'}}</span>
+                        </div>
+                        <div class="flex-between row-padding bill-row">
+                            <span>Delivery Partner Fee</span>
+                            <span class="text-primary">FREE</span>
+                        </div>
+                        <div class="flex-between total-pay-row">
+                            <span>Total Pay</span>
+                            <span>{{100 | currency:'INR'}}</span>
+                        </div>
+                    </div>
+                    @if (selectIndex()===0) {
+                    <button (click)="placedOrder()" class="place-order-btn">PLACE ORDER</button>
+                    } @else if(selectIndex()===1){
+                    <button (click)="placedOrder()" class="place-order-btn">DELIVER TO THIS ADDRESS</button>
+
+                    }
+                </div>
+            </div>
+        </div>
+        } @else {
+        <div class="empty-cart cart-empty-main cart-card flex-align-center">
+            <div class="empty-cart-item">
+                <div class="shopping-basket flex-center" aria-hidden="true">
+                    <span class="shopping-basket-icon">
+                        <i class="fa fa-shopping-basket"></i>
+                    </span>
+                </div>
+
+                <div class="empty-cart-text">
+                    <h2>Your cart is getting lonely</h2>
+                    <h3>Fill it up with all things good!</h3>
+                </div>
+
+            </div>
+            <div>
+                <button routerLink="/categories" class="countinue-shopping-btn">Continue Shopping</button>
+            </div>
+        </div>
+        }
+
+        <div #container>
+
+        </div>
+    </div>
+
+
+</div>

@@ -1,0 +1,13 @@
+.footer-container{
+    color: #ffffff;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.facebook, .instagram, .twitter {
+  color: #F5F5F5;                /* AA on #2E7D32 */
+  text-decoration: underline;
+  text-underline-offset: 0.125rem;
+  text-decoration-thickness: 0.125rem;
+}

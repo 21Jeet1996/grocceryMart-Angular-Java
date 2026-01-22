@@ -1,0 +1,52 @@
+.header-component{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1030;
+    background-color: #2E7D32;
+    /* padding: 0.625rem 1.25rem; */
+    box-shadow: 0 0.125rem 0.3125rem rgba(0, 0, 0, 0.2); /* Adds a subtle shadow for depth */
+    /* justify-content: space-between; */
+    flex-wrap: wrap;
+    margin-bottom: 0;
+    list-style: none;
+    display: flex;
+}
+
+.app-content {
+    display: flex;
+    flex-direction: column;
+    min-height: 91.2%;
+    margin: 0;
+    padding-top: var(--header-height);
+    /* padding-bottom: var(--footer-height); */
+    /* min-height: 100vh; */
+    box-sizing: border-box;
+}
+
+@media (max-width: 64rem){
+    .header-component{
+        padding: 0.5rem 0.9375rem;
+    }
+}
+
+@media (max-width: 48rem){
+    .header-component{
+        flex-direction: column;
+        padding: 0.625rem;
+    }
+}
+
+.footer-component{
+    position: relative;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1030;
+    padding: 0.625rem 1.25rem;
+    background-color: #2E7D32;
+    justify-content: center;
+}

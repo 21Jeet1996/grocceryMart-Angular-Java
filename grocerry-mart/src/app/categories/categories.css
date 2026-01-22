@@ -1,0 +1,207 @@
+.example-container {
+  display: flex;
+  flex-direction: column;
+  /* Use natural flow instead of absolute positioning to adapt to header height */
+  height: calc(100vh - var(--header-height));
+  /* Fill space between header and footer */
+  overflow: hidden;
+  /* padding-bottom: var(--footer-height); */
+}
+
+/* Remove manual margin adjustments since we are now in the document flow */
+.example-sidenav-container {
+  flex: 1;
+  height: 100%;
+}
+
+.sidenav {
+  width: 15.625rem;
+  background-color: #f5f5f5;
+  border-right: 0.0625rem solid #ddd;
+  overflow-y: auto;
+}
+
+/* Enable independent scrolling for the Main Content */
+mat-sidenav-content {
+  height: 100%;
+  overflow-y: auto;
+  /* padding-bottom: var(--footer-height); */
+}
+
+.content-padding {
+  padding: 1.25rem;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.product-card {
+  border: 0.0625rem solid #e0e0e0;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.product-card:hover {
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.15);
+  transform: translateY(-0.125rem);
+}
+
+.product-image {
+  height: 11.25rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fafafa;
+  padding: 0.625rem;
+}
+
+.product-image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.05);
+}
+
+.product-details {
+  padding: 1rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-details h3 {
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+  font-weight: 600;
+  color: #333;
+  line-height: 1.4;
+}
+
+.product-details .price {
+  font-weight: 700;
+  color: #2E7D32;
+  font-size: 1.1rem;
+  margin: 0 0 0.25rem;
+}
+
+.product-details .brand {
+  font-size: 0.85rem;
+  color: #757575;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.03125rem;
+}
+
+.selected {
+  background-color: rgba(46, 125, 50, 0.08);
+  font-weight: 500;
+  color: #2E7D32;
+  /* Primary color */
+  border-left: 0.25rem solid #2E7D32;
+}
+
+.add-cart-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1rem 1rem;
+}
+
+.add-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.03125rem;
+  padding: 0.25rem 1rem;
+  transition: all 0.2s ease;
+  background-color: #2E7D32;
+  color: white;
+  border-radius: 1.25rem;
+}
+
+.add-btn:hover {
+  background-color: #1b5e20;
+  box-shadow: 0 0.25rem 0.5rem rgba(46, 125, 50, 0.3);
+  color: #ffffff;
+}
+
+.add-btn:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 37.5rem) {
+
+  /* On mobile, the sidenav is fixed/over, so we don't need special margins for the container */
+  .example-toolbar {
+    position: sticky;
+    /* Keep toolbar visible if desired, or let it scroll */
+    top: 0;
+    z-index: 2;
+  }
+}
+
+/* Sticky Header Styles */
+mat-sidenav-content mat-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: white;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.05);
+  /* Subtle shadow for depth */
+}
+
+mat-sidenav mat-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #f5f5f5;
+  border-bottom: 0.0625rem solid #e0e0e0;
+}
+
+h1.example-app-name {
+  margin-left: 0.5rem;
+}
+
+.example-sidenav-container {
+  /* When the sidenav is not fixed, stretch the sidenav container to fill the available space. This
+     causes `<mat-sidenav-content>` to act as our scrolling element for desktop layouts. */
+  flex: 1;
+}
+
+@media (max-width: 37.5rem) {
+  .example-sidenav-container {
+    /* When the sidenav is fixed, don't constrain the height of the sidenav container. This allows the
+           `<body>` to be our scrolling element for mobile layouts. */
+    flex: 1 0 auto;
+  }
+}
+
+.side-nav-list {
+  padding: 0 0;
+}
+
+.side-nav-item,
+.main-toolbar-item {
+  border: 0.03125rem solid #BDBDBD;
+  border-radius: 0.5rem !important;
+  background-color: #F1F8E9;
+  color: #212121;
+}
