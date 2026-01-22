@@ -1,0 +1,22 @@
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+**/.idea/
+**/.vscode/
+
+# Angular/Node
+grocerry-mart/node_modules/
+grocerry-mart/dist/
+grocerry-mart/.angular/
+
+# Java/Maven
+product-services/target/
+product-services/.mvn/
+security/target/
+security/.mvn/
+
+# Logs and cache
+**/*.log
+**/.cache/

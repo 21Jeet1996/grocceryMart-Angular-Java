@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: security
+  #datasource:
+   # url: jdbc:mysql://localhost:3306/enterprise_auth?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+   # username: your_user
+   # password: your_password
+  #jpa:
+  #  hibernate:
+   #   ddl-auto: update # use flyway for prod
+   # show-sql: false
+   ## properties:
+    #  hibernate:
+    #    format_sql: true
+
+  datasource:
+    url: jdbc:h2:file:./data/demo
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: password
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  secret: "replace-with-256-bit-secret-key-very-long-and-random"
+  issuer: "your-company"
+  expiration-minutes: 60
+
+server:
+  port: 8081
+
+
+spring.h2.console.enabled: true
+spring.h2.console.path: /h2-console
